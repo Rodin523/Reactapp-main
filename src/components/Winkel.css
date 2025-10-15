@@ -1,0 +1,16 @@
+.winkel {
+    padding: 20px;
+  }
+  
+  .winkel ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .winkel li {
+    background-color: #f4f4f4;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+  }
+  
